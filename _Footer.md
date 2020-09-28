@@ -1,0 +1,1 @@
+[js-database](https://github.com/nsc-de/js-database) by [Nicolas Schmidt](https://github.com/nsc-de) | License [BSD-2-Clause](https://github.com/nsc-de/js-database/blob/master/LICENSE) | [read the docs](https://github.com/nsc-de/js-database/wiki)
