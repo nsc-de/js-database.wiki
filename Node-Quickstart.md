@@ -1,5 +1,3 @@
-# Node Quickstart
-
 _Start your project faster by using a template_
 
 ## Quickstart files
