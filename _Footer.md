@@ -1,1 +1,7 @@
-[js-database](https://github.com/nsc-de/js-database) by [Nicolas Schmidt](https://github.com/nsc-de) | License [BSD-2-Clause](https://github.com/nsc-de/js-database/blob/master/LICENSE) | [read the docs](https://github.com/nsc-de/js-database/wiki)
+<p align="center">
+<img src="https://github.com/nsc-de/js-database/blob/master/images/logo-line.png" alt="Logo" width="100%" />
+<br>
+</p>
+<p align="right">
+<a href="https://github.com/nsc-de/js-database">js-database</a> by <a href="https://github.com/nsc-de">Nicolas Schmidt</a> | License <a href="https://github.com/nsc-de/js-database/blob/master/LICENSE">BSD-2-Clause</a> | <a href="https://github.com/nsc-de/js-database/wiki">read the docs</a>
+</p>
