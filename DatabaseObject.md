@@ -22,7 +22,7 @@ The data of the DatabaseObject
 ### length
 _(get)_
 Returns the size of the DatabaseObject
-<br><br>
+<br><br><br>
 
 
 ## Functions
@@ -34,7 +34,7 @@ Sets a value from the DatabaseObject
 **value** _the value to apply to the given path_<br>
 
 **returns** _the DatabaseArray itself, so you can chain operations like that_<br>
-<br><br>
+<br><br><br>
 
 
 ### setDefault()
