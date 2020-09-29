@@ -1,6 +1,6 @@
 <hr>
 <p align="center">
-<img src="https://github.com/nsc-de/js-database/blob/master/images/logo-line.png" alt="Logo" width="100%" />
+<img src="https://github.com/nsc-de/js-database/blob/master/images/wiki.png" alt="Logo" width="100%" />
 <br>
 </p>
 <p align="right">
