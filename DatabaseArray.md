@@ -16,13 +16,13 @@
 ### data
 _(get & set)_
 The data of the DatabaseArray
-<br><br>
+<br><br><br>
 
 
 ### length
 _(get)_
 Returns the length of the array
-<br><br>
+<br><br><br>
 
 
 ## Functions
