@@ -113,9 +113,9 @@ null as argument.
 **Deprecated:** ⛔ Using this function with that argument does nothing and just slows down your process
 
 **parameters:**<br>
-**val** 📋 the value to create a database-value from
+**val** ❓ undefined
 
-**returns** ⛔ the same null that is given as input
+**returns** ⛔ null
 <br><br><br>
 
 
@@ -127,7 +127,7 @@ undefinedas argument.
 **Deprecated:** ⛔ Using this function with that argument does nothing and just slows down your process
 
 **parameters:**<br>
-**val** 📋 the value to create a database-value from
+**val** ❓ undefined
 
-**returns** ⛔ the same undefined that is given as input
+**returns** ⛔ undefined
 <br><br><br>
