@@ -7,6 +7,7 @@
 * [Node Quickstart](https://github.com/nsc-de/js-database/wiki/Node-Quickstart)
 * Classes
   * [Database](https://github.com/nsc-de/js-database/wiki/Database)
+  * [SyncDatabase](https://github.com/nsc-de/js-database/wiki/SyncDatabase)
   * [DatabaseArray](https://github.com/nsc-de/js-database/wiki/DatabaseArray)
   * [DatabaseObject](https://github.com/nsc-de/js-database/wiki/DatabaseObject)
 
