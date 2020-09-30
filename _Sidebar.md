@@ -3,7 +3,7 @@
 </a>
 
 ## Sidebar
-
+* [Start](https://github.com/nsc-de/js-database/wiki)
 * [Node Quickstart](https://github.com/nsc-de/js-database/wiki/Node-Quickstart)
 * Functions
   * [createDatabaseValue()](https://github.com/nsc-de/js-database/wiki/function-createDatabaseValue)
