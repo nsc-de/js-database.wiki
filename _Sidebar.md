@@ -11,6 +11,7 @@
   * [DatabaseObject](https://github.com/nsc-de/js-database/wiki/class-DatabaseObject)
   * [SyncDatabase](https://github.com/nsc-de/js-database/wiki/class-SyncDatabase)
 * Interfaces
+  * [DatabaseAdapter](https://github.com/nsc-de/js-database/wiki/interface-DatabaseAdapter)
   * [SyncDatabaseAdapter](https://github.com/nsc-de/js-database/wiki/interface-SyncDatabaseAdapter)
 
 <a href="https://github.com/nsc-de/js-database/wiki">
