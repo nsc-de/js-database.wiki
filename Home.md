@@ -5,7 +5,9 @@ Welcome to the js-database wiki!
 
 * [Node Quickstart](https://github.com/nsc-de/js-database/wiki/Node-Quickstart)
 * Classes
-  * [Database](https://github.com/nsc-de/js-database/wiki/Database)
-  * [DatabaseArray](https://github.com/nsc-de/js-database/wiki/DatabaseArray)
-  * [DatabaseObject](https://github.com/nsc-de/js-database/wiki/DatabaseObject)
-  * [SyncDatabase](https://github.com/nsc-de/js-database/wiki/SyncDatabase)
+  * [Database](https://github.com/nsc-de/js-database/wiki/class-Database)
+  * [DatabaseArray](https://github.com/nsc-de/js-database/wiki/class-DatabaseArray)
+  * [DatabaseObject](https://github.com/nsc-de/js-database/wiki/class-DatabaseObject)
+  * [SyncDatabase](https://github.com/nsc-de/js-database/wiki/class-SyncDatabase)
+* Interfaces
+  * [SyncDatabaseAdapter](https://github.com/nsc-de/js-database/wiki/interface-SyncDatabaseAdapter)
