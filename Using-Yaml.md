@@ -13,7 +13,7 @@ install `js-yaml` using yarn
 yarn add nscdb
 ```
 
-## Async Yaml
+## Async Yaml Adapter
 ### Importing
 
 (You can remove the import of the json adapter and replace it with this one)
@@ -35,7 +35,7 @@ let database = await createDatabase(new YamlFileAdapter ("./database.yml"));
 From here it is the same as with the json adapter. The database should act exactly the same.
 
 
-## Sync Yaml
+## Sync Yaml Adapter
 ### Importing
 
 (You can remove the import of the json adapter and replace it with this one)
