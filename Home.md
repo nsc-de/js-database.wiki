@@ -7,6 +7,13 @@ Welcome to the js-database wiki!
 * Guides
   * [Node Quickstart](https://github.com/nsc-de/js-database/wiki/Node-Quickstart)
   * [Using Yaml instead of Json](https://github.com/nsc-de/js-database/wiki/Using-Yaml)
+
+---
+
+### Every single bit explained
+[See the typedoc](https://nsc-de.github.io/js-database/)
+
+
 * Functions
   * [createDatabaseValue()](https://github.com/nsc-de/js-database/wiki/function-createDatabaseValue)
   * [getNormalValue()](https://github.com/nsc-de/js-database/wiki/function-getNormalValue())
