@@ -1,16 +1,8 @@
-_Start your project faster by using a template_
-
 ## Quickstart files
 
-| Async | Typescript                                                                                                 | Javascript                                                                                                 |
-|-------|------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
-| Json  | [Typescript Json](https://github.com/nsc-de/js-database/blob/master/example/typescript/quickstart.ts)      | [Javascript Json](https://github.com/nsc-de/js-database/blob/master/example/javascript/quickstart.js)      |
-| Yaml  | [Typescript Yaml](https://github.com/nsc-de/js-database/blob/master/example/typescript/yaml-quickstart.ts) | [Javascript Yaml](https://github.com/nsc-de/js-database/blob/master/example/javascript/yaml-quickstart.js) |
+_Start your project faster by using a template_
 
-| Sync | Typescript                                                                                                      | Javascript                                                                                                      |
-|------|-----------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| Json | [Typescript Json](https://github.com/nsc-de/js-database/blob/master/example/typescript/quickstart-sync.ts)      | [Javascript Json](https://github.com/nsc-de/js-database/blob/master/example/javascript/quickstart-sync.js)      |
-| Yaml | [Typescript Yaml](https://github.com/nsc-de/js-database/blob/master/example/typescript/yaml-quickstart-sync.ts) | [Javascript Yaml](https://github.com/nsc-de/js-database/blob/master/example/javascript/yaml-quickstart-sync.js) |
+We've prepared some templates for you to make your start as easy and fast as possible. You can find The quickstart templates [here](https://github.com/nsc-de/js-database/wiki/Templates#default-quick-start).
 
 ## Quickstart Tutorial
 
