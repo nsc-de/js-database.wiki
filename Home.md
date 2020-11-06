@@ -6,6 +6,7 @@ Welcome to the js-database wiki!
 * [Start](https://github.com/nsc-de/js-database/wiki)
 * Guides
   * [Node Quickstart](https://github.com/nsc-de/js-database/wiki/Node-Quickstart)
+  * [Synchronous Usage](https://github.com/nsc-de/js-database/wiki/Synchronous-usage)
   * [Using Yaml](https://github.com/nsc-de/js-database/wiki/Using-Yaml)
   * [Using XML](https://github.com/nsc-de/js-database/wiki/Using-XML)
 * [See all Templates](https://github.com/nsc-de/js-database/wiki/Templates)
