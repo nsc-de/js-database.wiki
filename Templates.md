@@ -24,6 +24,11 @@ This is basically all the same, chose the one that is the best for you
       <td><a href="https://github.com/nsc-de/js-database/blob/master/example/typescript/yaml-quickstart.ts">(async) Typescript + Yaml</a></td>
       <td><a href="https://github.com/nsc-de/js-database/blob/master/example/javascript/yaml-quickstart.js">(async) Javascript + Yaml</a></td>
     </tr>
+    <tr>
+      <td>XML</td>
+      <td><a href="https://github.com/nsc-de/js-database/blob/master/example/typescript/xml-quickstart.ts">(async) Typescript + XML</a></td>
+      <td><a href="https://github.com/nsc-de/js-database/blob/master/example/javascript/xml-quickstart.js">(async) Javascript + XML</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -46,6 +51,11 @@ This is basically all the same, chose the one that is the best for you
       <td>Yaml</td>
       <td><a href="https://github.com/nsc-de/js-database/blob/master/example/typescript/yaml-quickstart-sync.ts">(sync) Typescript + Yaml</a></td>
       <td><a href="https://github.com/nsc-de/js-database/blob/master/example/javascript/yaml-quickstart-sync.js">(sync) Javascript + Yaml</a></td>
+    </tr>
+    <tr>
+      <td>XML</td>
+      <td><a href="https://github.com/nsc-de/js-database/blob/master/example/typescript/xml-quickstart-sync.ts">(sync) Typescript + XML</a></td>
+      <td><a href="https://github.com/nsc-de/js-database/blob/master/example/javascript/xml-quickstart-sync.js">(sync) Javascript + XML</a></td>
     </tr>
   </tbody>
 </table>
