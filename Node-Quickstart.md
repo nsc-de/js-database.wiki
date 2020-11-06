@@ -2,7 +2,7 @@
 
 _Start your project faster by using a template_
 
-We've prepared some templates for you to make your start as easy and fast as possible. You can find The quickstart templates [here](https://github.com/nsc-de/js-database/wiki/Templates#default-quick-start).
+We've prepared some templates for you to make your start as easy and fast as possible. You can find the quickstart templates [here](https://github.com/nsc-de/js-database/wiki/Templates#default-quick-start).
 
 ## Quickstart Tutorial
 
@@ -61,77 +61,8 @@ console.log(database.data);
 await database.saveData();
 ```
 
-### Yaml
-
-If you want to use yaml instead, replace the json adapter with a yaml adapter and install `js-yaml` api
-<br><br>
-install `js-yaml` using npm
-```sh
-npm i js-yaml
-```
-Import using Typescript
-```ts
-import { YamlFileAdapter } from 'nscdb/yaml_adapter';
-```
-Import using Javascript
-```js
-const { YamlFileAdapter } = require('nscdb/yaml_adapter');
-```
-Database creation
-```js
-let database = await createDatabase(new JsonFileAdapter("./database.json"));
-```
-
-### Synchronous usage
-_**Warning:** Using synchronus versions of some adapters may slow down you application._
-
-First of all use the synchronous adapters of the adapter
-<br><br>
-Typescript
-```ts
-import { createDatabase } from 'nscdb';
-import { SyncJsonFileAdapter } from 'nscdb/json_adapter';
-```
-Javascript
-```js
-const { createDatabase } = require('nscdb');
-const { SyncJsonFileAdapter } = require('nscdb/json_adapter');
-```
-Now you can use the normal quickstart, but no await is needed anymore
-```js
-let database = createDatabase(new JsonFileAdapter("./database.json"));
-
-// Set defaults
-database.setDefaults({
-  users: []
-});
-
-// Push a value into the Database
-let users = database.get("users");
-users.push({
-  id: database.generateId("users"),
-  name: 'Harleen Dolan',
-  password: 'a password'
-});
-  
-users.push({
-  id: database.generateId("users"),
-  name: 'Lisa Bradley',
-  password: 'another password'
-});
-
-// print output data from the database
-console.log(database.data);
-
-// Console Output:
-// >> {
-// >>   users: [
-// >>     { id: 0, name: 'Harleen Dolan', password: 'a password' },
-// >>     { id: 1, name: 'Lisa Bradley', password: 'another password' }
-// >>   ],
-// >>   id_counters: { users: 1 }
-// >> }
-
-// Save the Database
-database.saveData();
-```
+### Continue after Quickstart
+_Have a look at these follow-up-guides_
+* [Synchronous Usage (instead of the Async usage)](https://github.com/nsc-de/js-database/wiki/Synchronous-usage)
+* [Using Yaml (instead of json)](https://github.com/nsc-de/js-database/wiki/Using-Yaml)
+* [Using XML (instead of json)](https://github.com/nsc-de/js-database/wiki/Using-XML)
