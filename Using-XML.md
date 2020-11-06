@@ -3,7 +3,7 @@ If you want to use xml instead of json, it's quite simple. You just need to repl
 
 ## General
 
-### Installing `js-yaml`
+### Installing `xml-js`
 install `xml-js` using npm
 ```sh
 npm i xml-js
@@ -30,7 +30,7 @@ const { XMLFileAdapter } = require('nscdb/xml_adapter');
 ### Database Creation
 When creating a database you have to use the XMLFileAdapter instead of the JsonFileAdapter.
 ```js
-let database = await createDatabase(new XMLFileAdapter ("./database.yml"));
+let database = await createDatabase(new XMLFileAdapter ("./database.xml"));
 ```
 From here it is the same as with the json adapter. The database should act exactly the same.
 
@@ -52,6 +52,6 @@ const { SyncXMLFileAdapter } = require('nscdb/xml_adapter');
 ### Database Creation
 When creating a database you have to use the SyncXMLFileAdapter instead of the SyncXMLFileAdapter.
 ```js
-let database = createDatabase(new SyncXMLFileAdapter ("./database.yml"));
+let database = createDatabase(new SyncXMLFileAdapter ("./database.xml"));
 ```
 From here it is the same as with the json adapter. The database should act exactly the same.
