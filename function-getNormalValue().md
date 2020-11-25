@@ -36,7 +36,7 @@
 
 
 ### getNormalValue(val : any[]) : any[]
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 an array as argument.
 
@@ -50,7 +50,7 @@ an array as argument.
 
 
 ### getNormalValue(val : JSObject) : JSObject
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 a object as argument.
 
@@ -64,7 +64,7 @@ a object as argument.
 
 
 ### getNormalValue(val : string) : string
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 a string as argument.
 
@@ -78,7 +78,7 @@ a string as argument.
 
 
 ### getNormalValue(val : number) : number
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 a number as argument.
 
@@ -92,7 +92,7 @@ a number as argument.
 
 
 ### getNormalValue(val : boolean) : boolean
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 a boolean as argument.
 
@@ -106,7 +106,7 @@ a boolean as argument.
 
 
 ### getNormalValue(val : null) : null
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 null as argument.
 
@@ -120,7 +120,7 @@ null as argument.
 
 
 ### getNormalValue(val : undefined) : undefined
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 undefinedas argument.
 
