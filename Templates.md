@@ -3,7 +3,7 @@
 _Start your project faster by using a template_
 
 ### Default Quick Start
-This is basically all the same, chose the one that is the best for you
+These are basically all the same, choose the one that you think is best for you
 
 <table>
   <thead>
