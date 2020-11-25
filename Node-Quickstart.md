@@ -2,7 +2,7 @@
 
 _Start your project faster by using a template_
 
-We've prepared some templates for you to make your start as easy and fast as possible. You can find the quickstart templates [here](https://github.com/nsc-de/js-database/wiki/Templates#default-quick-start).
+We've prepared some templates for you to make your start as fast as possible. You can find the quickstart templates [here](https://github.com/nsc-de/js-database/wiki/Templates#default-quick-start).
 
 ## Quickstart Tutorial
 
