@@ -21,7 +21,7 @@ _for extended fields see [DatabaseObject](https://github.com/nsc-de/js-database/
 _for extended functions see [DatabaseObject](https://github.com/nsc-de/js-database/wiki/DatabaseObject#functions )_
 
 ### saveData()
-Save the data from the database
+Save the data to the database
 
 **returns** _⌛ Promise (Ready when saved) >> the database itself, so you can chain operations_<br>
 <br><br>
