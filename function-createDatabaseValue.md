@@ -36,7 +36,7 @@
 
 
 ### createDatabaseValue(val : DatabaseObject) : DatabaseObject
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 a DatabaseObject as argument.
 
@@ -50,7 +50,7 @@ a DatabaseObject as argument.
 
 
 ### createDatabaseValue(val : DatabaseArray) : DatabaseArray
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 a DatabaseArray as argument.
 
@@ -64,7 +64,7 @@ a DatabaseArray as argument.
 
 
 ### createDatabaseValue(val : string) : string
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 a string as argument.
 
@@ -78,7 +78,7 @@ a string as argument.
 
 
 ### createDatabaseValue(val : number) : number
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 a number as argument.
 
@@ -92,7 +92,7 @@ a number as argument.
 
 
 ### createDatabaseValue(val : boolean) : boolean
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 a boolean as argument.
 
@@ -106,7 +106,7 @@ a boolean as argument.
 
 
 ### createDatabaseValue(val : null) : null
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 null as argument.
 
@@ -120,7 +120,7 @@ null as argument.
 
 
 ### createDatabaseValue(val : undefined) : undefined
-This function is not realy usefull. It gives just the input back.<br>
+This function is not really useful. It gives just the input back.<br>
 It is just implemented that you don't get an error when you give<br>
 undefinedas argument.
 
